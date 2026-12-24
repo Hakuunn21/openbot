@@ -2207,7 +2207,11 @@ textarea {
 }
 
 .sidebar-agent-item + .sidebar-agent-item,
-.sidebar:not(.sidebar-compact) .sidebar-section-body > .sidebar-agent-item:first-child {
+.sidebar:not(.sidebar-compact)
+  .sidebar-chat-group:has(> header)
+  > .sidebar-section-collapse
+  > .sidebar-section-body
+  > .sidebar-agent-item:first-child {
   margin-top: var(--openbot-space-1);
 }
 
