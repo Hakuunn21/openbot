@@ -55,7 +55,7 @@ function SwipeActions({
           : interpolate(
               -translation.get() * END_X,
               [0, revealDistance, commitTranslation],
-              [0.65, 0.88, 1],
+              [0.65, 1, 1.1],
               Extrapolation.CLAMP,
             ),
       },
@@ -68,7 +68,7 @@ function SwipeActions({
     <>
       <Animated.View
         pointerEvents="none"
-        className="absolute size-16 rounded-full"
+        className="absolute size-15 rounded-full"
         style={[{ backgroundColor: background }, circleStyle]}
       />
       {icon}
